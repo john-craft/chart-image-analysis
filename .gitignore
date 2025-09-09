@@ -1,0 +1,4 @@
+charts/
+helm-charts/
+.claude
+strimzi-kafka-operator/
